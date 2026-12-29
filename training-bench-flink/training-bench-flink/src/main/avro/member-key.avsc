@@ -1,0 +1,16 @@
+{
+  "type": "record",
+  "name": "Key",
+  "namespace": "training_bench_connect_v2.public.members",
+  "fields": [
+    {
+      "name": "id",
+      "type": {
+        "type": "long",
+        "connect.default": 0
+      },
+      "default": 0
+    }
+  ],
+  "connect.name": "training_bench_connect_v2.public.members.Key"
+}
